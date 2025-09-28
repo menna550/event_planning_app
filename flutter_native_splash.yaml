@@ -1,0 +1,12 @@
+flutter_native_splash:
+  color: "#101127"
+  image: assets/EventlyLogo.png
+  branding: assets/branding_logo.png
+  android_gravity: fill
+
+  android_12:
+    image: assets/EventlyLogo.png
+    branding: assets/branding_logo.png
+    android_gravity: fill
+
+  web: false
